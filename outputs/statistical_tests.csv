@@ -1,0 +1,7 @@
+Question,Test,Result,p,Effect size,Answer
+Is discount related to profit?,Spearman,rho = -0.54 (Pearson r = -0.22),< 1e-300,large,Yes
+Is discount related to margin?,Pearson,r = -0.86,< 1e-300,R² = 0.75,"Yes, strongly"
+Do discounted lines earn the same?,Welch t,$-6.66 vs $66.90 per line,4.4e-55,d = -0.32,No
+Is margin equal across regions?,Kruskal-Wallis,H = 237,4.3e-51,ε² = 0.023,"No, but a small effect"
+Is ship mode independent of segment?,Chi-square,χ² = 28.1,9.0e-05,V = 0.037,"No, but negligible"
+Are sales normally distributed?,Shapiro-Wilk,W = 0.34,2.1e-86,,No

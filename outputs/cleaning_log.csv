@@ -1,0 +1,7 @@
+Check,Found,Action
+Missing values,0.0,none
+Duplicate rows ignoring Row ID,1.0,kept: could be a repeated line on one order; total effect is negligible
+Postal codes shorter than 5 digits,438.0,leading zero restored
+Product IDs that map to more than one name,32.0,group by ID
+"Sales outliers (IQR), % of lines",11.7,kept: real large orders
+"Profit outliers (IQR), % of lines",18.8,kept: real large losses

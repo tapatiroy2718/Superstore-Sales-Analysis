@@ -1,0 +1,25 @@
+{
+  "sep_nov_dec_share": 42.9,
+  "lines_ge30_pct": 13.9,
+  "profit_ge30": -135376,
+  "profit_gt20": -135376,
+  "lines_gt20_pct": 13.9,
+  "loss_rate_gt20": 96.8,
+  "loss_rate_le20": 6.1,
+  "top20_profit_share": 81.4,
+  "loss_customers": 155,
+  "central_gap_raw": -32.4,
+  "central_gap_adj": 0.8,
+  "central_adj_ci": [
+    0.2,
+    1.4
+  ],
+  "cap_no_loss": 505588,
+  "cap_all_lost": 421773,
+  "base_profit": 286397,
+  "aov": 458.6,
+  "aov_ci": [
+    432,
+    485
+  ]
+}
